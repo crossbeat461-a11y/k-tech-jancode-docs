@@ -16,7 +16,7 @@ This repository provides a technical overview and the design philosophy behind t
 <summary><strong>🇯🇵 日本語解説を表示する (Click to expand)</strong></summary>
 
 ### 🛡️ 設計思想：Security & Offline-First
-機密性の高い商品情報を扱う現場のセキュリティリスクを考慮し、**「100%オフライン・外部依存ゼロ」**で完結するように設計されています。
+機密性の高い商品情報を扱う現場のセキュリティリスクを考慮し、「100%オフライン・外部依存ゼロ」で完結するように設計されています。
 
 *   **高セキュリティ:** Web APIを利用しないため、インターネット環境のないクローズドなネットワーク内でも安全に使用可能です。
 *   **高ポータビリティ:** 外部フォントやアドインのインストール権限がないPC環境でも、Excelさえあれば即座に動作します。
