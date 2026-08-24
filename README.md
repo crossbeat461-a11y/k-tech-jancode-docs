@@ -63,9 +63,9 @@ Beyond simple calculation, the tool implements UI/UX features to prevent operati
 *   **Dependencies:** None (Native Excel features only)
 
 ## 👤 Author
-**k-Tech Studio**
+**K-Tech Studio**
 *   [Portfolio](https://k-tech-lab.vercel.app/)
 *   [X (Twitter)](https://x.com/K_Tech_Dev)
 *   [GitHub](https://github.com/crossbeat461-a11y)
 
-&copy; 2026 k-Tech Studio. Stay curious.
+&copy; 2026 K-Tech Studio. Stay curious.
