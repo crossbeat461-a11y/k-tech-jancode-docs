@@ -64,13 +64,13 @@ Beyond simple calculation, the tool implements UI/UX features to prevent operati
 *   **Dependencies:** None (Native Excel features only)
 
 ## 👤 Author
-**K-Tech Studio**
+**K-Tech Lab**
 *   [Buy Windows — $8](https://buymeacoffee.com/k_tech_studio/e/605204)
 *   [Buy Mac — $8](https://buymeacoffee.com/k_tech_studio/e/605228)
 *   [note Windows](https://note.com/ktech_dev/n/nf2fc9e3e7bc0)
 *   [note Mac](https://note.com/ktech_dev/n/n2de43b9c2950)
-*   [Portfolio](https://k-tech-lab.vercel.app/)
+*   [Portfolio](https://k-techlab.com/)
 *   [X (Twitter)](https://x.com/K_Tech_Dev)
 *   [GitHub](https://github.com/crossbeat461-a11y)
 
-&copy; 2026 K-Tech Studio. Stay curious.
+&copy; 2026 K-Tech Lab. Stay curious.
