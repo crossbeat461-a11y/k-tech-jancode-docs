@@ -6,7 +6,7 @@
 本リポジトリは、Excel VBAを用いた「JANコード一括作成ツール」の設計思想および技術解説を目的としています。
 This repository provides a technical overview and the design philosophy behind the Excel VBA-based JAN Barcode Generator.
 
-[Buy Windows — $8](https://buymeacoffee.com/k_tech_studio/e/605204) / [Buy Mac — $8](https://buymeacoffee.com/k_tech_studio/e/605228)  
+[Buy Windows — $8](https://buymeacoffee.com/k_tech_lab/e/605204) / [Buy Mac — $8](https://buymeacoffee.com/k_tech_lab/e/605228)  
 [Product LP](https://jancode-psi.vercel.app/) / [note Windows (¥1,000)](https://note.com/ktech_dev/n/nf2fc9e3e7bc0) / [note Mac (¥1,000)](https://note.com/ktech_dev/n/n2de43b9c2950)
 
 ---
@@ -65,8 +65,8 @@ Beyond simple calculation, the tool implements UI/UX features to prevent operati
 
 ## 👤 Author
 **K-Tech Lab**
-*   [Buy Windows — $8](https://buymeacoffee.com/k_tech_studio/e/605204)
-*   [Buy Mac — $8](https://buymeacoffee.com/k_tech_studio/e/605228)
+*   [Buy Windows — $8](https://buymeacoffee.com/k_tech_lab/e/605204)
+*   [Buy Mac — $8](https://buymeacoffee.com/k_tech_lab/e/605228)
 *   [note Windows](https://note.com/ktech_dev/n/nf2fc9e3e7bc0)
 *   [note Mac](https://note.com/ktech_dev/n/n2de43b9c2950)
 *   [Portfolio](https://k-techlab.com/)
